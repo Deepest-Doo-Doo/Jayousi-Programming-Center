@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #020617;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px;
+}
+
+.hero-text {
+  max-width: 400px;
+}
+
+.hero-image img {
+  width: 500px;
+  transition: 0.4s;
+}
+
+/* 🔥 FUTURISTIC HOVER */
+.hero-image img:hover {
+  transform: scale(1.1) translateX(20px);
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 12px;
+  width: 200px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: #1e293b;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  background: rgba(0, 0, 0, 0.4); /* transparency */
+  backdrop-filter: blur(10px);   /* glass effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+
+  text-align: center;
+  padding: 15px;
+  color: white;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card {
+  line-height: 1.6;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
